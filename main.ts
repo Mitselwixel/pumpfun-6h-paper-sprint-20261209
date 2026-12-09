@@ -39,8 +39,8 @@ const BUY_SLIPPAGE_BPS = 800;
 
 // Exit rules (multiples of the blended entry price, fees included in cost).
 const STOP_LOSS = 0.85;
-const TRAIL_ARM = 1.15; // trailing stop arms after this gain
-const TRAIL_GIVEBACK = 0.88; // exit if price falls to this share of the peak
+const TRAIL_ARM = 1.2; // trailing stop arms after this gain
+const TRAIL_GIVEBACK = 0.85; // exit if price falls to this share of the peak
 const STAGNATION_SEC = 240;
 const STAGNATION_GAIN = 1.05;
 const MAX_HOLD_SEC = 1800;
